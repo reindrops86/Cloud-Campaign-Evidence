@@ -1,14 +1,14 @@
 {
   "type": "bundle",
-  "id": "bundle--fb2994cd-7777-4000-8000-000000000000",
+  "id": "bundle--0c5a8a85-7777-4000-8000-000000000000",
   "spec_version": "2.1",
   "objects": [
     {
       "type": "threat-actor",
       "spec_version": "2.1",
-      "id": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "UNC-CLOUD-HARVESTER",
       "description": "Adversary activity cluster leveraging compromised cloud assets (AKIAIOSFODNN7EXAMPLE, 198.51.100.45) to execute automated recon, credential access, and potential storage exfiltration across targeted cloud tenants.",
       "threat_actor_types": [
@@ -20,9 +20,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--7dfb3cb4-2222-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "attack-pattern--d58ae0ac-2222-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "Valid Accounts: Cloud Accounts",
       "description": "MITRE ATT&CK Cloud Technique T1078.004 (Initial Access / Defense Evasion)",
       "external_references": [
@@ -36,9 +36,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--8b77feaa-2222-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "attack-pattern--c990fd7a-2222-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "Unsecured Credentials: Cloud Credentials",
       "description": "MITRE ATT&CK Cloud Technique T1552.005 (Credential Access)",
       "external_references": [
@@ -52,9 +52,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1bf5d691-2222-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "attack-pattern--89155df6-2222-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "Data from Cloud Storage Object",
       "description": "MITRE ATT&CK Cloud Technique T1530 (Exfiltration / Collection)",
       "external_references": [
@@ -68,9 +68,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--bd45219b-2222-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "attack-pattern--ae2e9675-2222-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "Application Layer Protocol: Web Protocols",
       "description": "MITRE ATT&CK Cloud Technique T1071.001 (Command and Control)",
       "external_references": [
@@ -84,9 +84,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9946c224-3333-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "indicator--8bed22ba-3333-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "IAM_ACCESS_KEY: AKIAIOSFODNN7EXAMPLE",
       "indicator_types": [
         "malicious-activity",
@@ -94,25 +94,25 @@
       ],
       "pattern": "[user-account:user_id = 'AKIAIOSFODNN7EXAMPLE']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-01T09:02:01+00:00",
+      "valid_from": "2026-12-02T09:01:33+00:00",
       "confidence": 75
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b30bc21d-4444-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--c477e332-4444-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "uses",
-      "source_ref": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "target_ref": "indicator--9946c224-3333-4000-8000-000000000000"
+      "source_ref": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "target_ref": "indicator--8bed22ba-3333-4000-8000-000000000000"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--cff97ae8-3333-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "indicator--5a1413b8-3333-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "IP: 198.51.100.45",
       "indicator_types": [
         "malicious-activity",
@@ -120,25 +120,25 @@
       ],
       "pattern": "[ipv4-addr:value = '198.51.100.45']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-01T09:02:01+00:00",
+      "valid_from": "2026-12-02T09:01:33+00:00",
       "confidence": 85
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ef22de24-4444-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--8bcec3fb-4444-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "uses",
-      "source_ref": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "target_ref": "indicator--cff97ae8-3333-4000-8000-000000000000"
+      "source_ref": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "target_ref": "indicator--5a1413b8-3333-4000-8000-000000000000"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e12057fa-3333-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "indicator--33093214-3333-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "IP: 203.0.113.88",
       "indicator_types": [
         "malicious-activity",
@@ -146,25 +146,25 @@
       ],
       "pattern": "[ipv4-addr:value = '203.0.113.88']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-01T09:02:01+00:00",
+      "valid_from": "2026-12-02T09:01:33+00:00",
       "confidence": 90
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--50ddadcd-4444-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--8ec8b47c-4444-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "uses",
-      "source_ref": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "target_ref": "indicator--e12057fa-3333-4000-8000-000000000000"
+      "source_ref": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "target_ref": "indicator--33093214-3333-4000-8000-000000000000"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--22cc00ea-3333-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "indicator--9bd11d9c-3333-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "name": "DOMAIN: exfil-cloud-storage.net",
       "indicator_types": [
         "malicious-activity",
@@ -172,94 +172,94 @@
       ],
       "pattern": "[domain-name:value = 'exfil-cloud-storage.net']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-01T09:02:01+00:00",
+      "valid_from": "2026-12-02T09:01:33+00:00",
       "confidence": 80
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f5b26584-4444-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--b4dfa2a4-4444-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "uses",
-      "source_ref": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "target_ref": "indicator--22cc00ea-3333-4000-8000-000000000000"
+      "source_ref": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "target_ref": "indicator--9bd11d9c-3333-4000-8000-000000000000"
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--4c2f5466-5555-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--f3149df8-5555-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "leveraged_by",
-      "source_ref": "indicator--9946c224-3333-4000-8000-000000000000",
-      "target_ref": "indicator--cff97ae8-3333-4000-8000-000000000000",
+      "source_ref": "indicator--8bed22ba-3333-4000-8000-000000000000",
+      "target_ref": "indicator--5a1413b8-3333-4000-8000-000000000000",
       "description": "CloudTrail AssumeRole / GetCallerIdentity API calls from IP",
       "confidence": 95
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--5ac95259-5555-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--45180a69-5555-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "resolved_to",
-      "source_ref": "indicator--cff97ae8-3333-4000-8000-000000000000",
-      "target_ref": "indicator--22cc00ea-3333-4000-8000-000000000000",
+      "source_ref": "indicator--5a1413b8-3333-4000-8000-000000000000",
+      "target_ref": "indicator--9bd11d9c-3333-4000-8000-000000000000",
       "description": "Passive DNS resolution & TLS cert colocation",
       "confidence": 85
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--5fb2ae10-5555-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--bfc38bd5-5555-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "leveraged_by",
-      "source_ref": "indicator--9946c224-3333-4000-8000-000000000000",
-      "target_ref": "indicator--e12057fa-3333-4000-8000-000000000000",
+      "source_ref": "indicator--8bed22ba-3333-4000-8000-000000000000",
+      "target_ref": "indicator--33093214-3333-4000-8000-000000000000",
       "description": "CloudTrail S3 GetObject & PutBucketPolicy calls",
       "confidence": 90
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--cb218323-6666-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--932d2447-6666-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "uses",
-      "source_ref": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "target_ref": "attack-pattern--7dfb3cb4-2222-4000-8000-000000000000"
+      "source_ref": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "target_ref": "attack-pattern--d58ae0ac-2222-4000-8000-000000000000"
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--03053a9f-6666-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--d1d4803f-6666-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "uses",
-      "source_ref": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "target_ref": "attack-pattern--8b77feaa-2222-4000-8000-000000000000"
+      "source_ref": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "target_ref": "attack-pattern--c990fd7a-2222-4000-8000-000000000000"
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--eb67e177-6666-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--b361bd0f-6666-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "uses",
-      "source_ref": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "target_ref": "attack-pattern--1bf5d691-2222-4000-8000-000000000000"
+      "source_ref": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "target_ref": "attack-pattern--89155df6-2222-4000-8000-000000000000"
     },
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--acf519ce-6666-4000-8000-000000000000",
-      "created": "2026-12-01T09:02:01+00:00",
-      "modified": "2026-12-01T09:02:01+00:00",
+      "id": "relationship--252c06cb-6666-4000-8000-000000000000",
+      "created": "2026-12-02T09:01:33+00:00",
+      "modified": "2026-12-02T09:01:33+00:00",
       "relationship_type": "uses",
-      "source_ref": "threat-actor--1ba4055a-1111-4000-8000-000000000000",
-      "target_ref": "attack-pattern--bd45219b-2222-4000-8000-000000000000"
+      "source_ref": "threat-actor--e393fa9e-1111-4000-8000-000000000000",
+      "target_ref": "attack-pattern--ae2e9675-2222-4000-8000-000000000000"
     }
   ]
 }
